@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ovos-skill-number-quiz-example"
+version = "0.1.0"
+description = "Say “let's have a quiz”: three questions, and Emkay counts the points. “Seven” and “7” are both right – the answer only has to be close enough."
+readme = "README.md"
+license = {text = "Apache-2.0"}
+authors = [{name = "emkay-voice"}]
+requires-python = ">=3.10"
+keywords = ["ovos", "openvoiceos", "skill", "emkay", "emkay-blocks"]
+dependencies = [
+    "ovos-workshop>=0.0.15,<10.0.0",
+    "ovos-number-parser",
+]
+
+# how OpenVoiceOS finds the skill: "<skill id>" = "<package>:<class>"
+[project.entry-points."opm.skill"]
+"ovos-skill-number-quiz-example.emkay-voice" = "ovos_skill_number_quiz_example:AQuizSkill"
+
+[tool.setuptools]
+packages = ["ovos_skill_number_quiz_example"]
+
+[tool.setuptools.package-data]
+ovos_skill_number_quiz_example = ["locale/**/*"]

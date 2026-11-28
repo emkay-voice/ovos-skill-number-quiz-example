@@ -1,0 +1,7 @@
+{
+  "name": "A quiz",
+  "description": "Say “let's have a quiz”: three questions, and Emkay counts the points. “Seven” and “7” are both right – the answer only has to be close enough.",
+  "examples": [
+    "lass uns ein quiz machen"
+  ]
+}
