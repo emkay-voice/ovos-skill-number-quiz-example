@@ -25,14 +25,14 @@
    "blocks": [
     {
      "type": "emkay_when_said",
-     "id": "m7(BV0L4XZFsqc(}7o5F",
+     "id": "[,Ry]ShhITpK+kk:ZzNY",
      "x": 30,
      "y": 30,
      "inputs": {
       "SENTENCES": {
        "block": {
         "type": "emkay_sentence",
-        "id": "Qj`qC]BHEXmT2KRC]qwX",
+        "id": "s6CJ]-8{h9l/TaQ4.iw-",
         "data": "{\"en-US\": \"let's have a quiz\", \"da-DK\": \"lad os tage en quiz\", \"de-DE\": \"lass uns ein quiz machen\", \"nl-NL\": \"laten we een quiz doen\", \"fr-FR\": \"faisons un quiz\", \"es-ES\": \"hagamos un concurso\", \"it-IT\": \"facciamo un quiz\", \"pt-BR\": \"vamos fazer um quiz\", \"pt-PT\": \"vamos fazer um quiz\", \"ca-ES\": \"fem un concurs\", \"gl-ES\": \"fagamos un concurso\", \"eu-ES\": \"egin dezagun galdetegi bat\"}",
         "fields": {
          "TEXT": "let's have a quiz"
@@ -40,7 +40,7 @@
         "next": {
          "block": {
           "type": "emkay_sentence",
-          "id": "KcD-?w{a9US$?Qn}Hw=d",
+          "id": "QuL;z@!Lbh_cNG6sy{:I",
           "data": "{\"en-US\": \"quiz time\", \"da-DK\": \"quiztid\", \"de-DE\": \"quizzeit\", \"nl-NL\": \"quiztijd\", \"fr-FR\": \"c'est l'heure du quiz\", \"es-ES\": \"hora del concurso\", \"it-IT\": \"è ora del quiz\", \"pt-BR\": \"hora do quiz\", \"pt-PT\": \"hora do quiz\", \"ca-ES\": \"hora del concurs\", \"gl-ES\": \"hora do concurso\", \"eu-ES\": \"galdetegi ordua\"}",
           "fields": {
            "TEXT": "quiz time"
@@ -52,7 +52,7 @@
       "DO": {
        "block": {
         "type": "variables_set",
-        "id": "8+NLU~#jOAW2Z8}J+tVL",
+        "id": "OoW6mNEL-Gt.$Uw9JlZd",
         "fields": {
          "VAR": {
           "id": "v_points"
@@ -62,7 +62,7 @@
          "VALUE": {
           "block": {
            "type": "math_number",
-           "id": "cUT{Y9K-9^j.LQkA=p2R",
+           "id": "QZeZ;!Q)X(t]XmHf!?;R",
            "fields": {
             "NUM": 0
            }
@@ -72,7 +72,7 @@
         "next": {
          "block": {
           "type": "emkay_say",
-          "id": "QDt{v1WS89Pu-lxXZC=P",
+          "id": "McPFw#9hYQ4ziY^=@m]1",
           "data": "{\"en-US\": \"Three questions. Here we go!\", \"da-DK\": \"Tre spørgsmål. Så kører vi!\", \"de-DE\": \"Drei Fragen. Los geht's!\", \"nl-NL\": \"Drie vragen. Daar gaan we!\", \"fr-FR\": \"Trois questions. C'est parti !\", \"es-ES\": \"Tres preguntas. ¡Vamos allá!\", \"it-IT\": \"Tre domande. Si comincia!\", \"pt-BR\": \"Três perguntas. Vamos lá!\", \"pt-PT\": \"Três perguntas. Vamos lá!\", \"ca-ES\": \"Tres preguntes. Som-hi!\", \"gl-ES\": \"Tres preguntas. Imos alá!\", \"eu-ES\": \"Hiru galdera. Hasi gaitezen!\"}",
           "fields": {
            "TEXT": "Three questions. Here we go!"
@@ -80,7 +80,7 @@
           "next": {
            "block": {
             "type": "emkay_ask",
-            "id": "XN6R;(0Z#b.S0l5L_?{r",
+            "id": "JaL7s~}j`|kQ0Ez?*kDd",
             "data": "{\"en-US\": \"What is three plus four?\", \"da-DK\": \"Hvad er tre plus fire?\", \"de-DE\": \"Was ist drei plus vier?\", \"nl-NL\": \"Hoeveel is drie plus vier?\", \"fr-FR\": \"Combien font trois plus quatre ?\", \"es-ES\": \"¿Cuánto es tres más cuatro?\", \"it-IT\": \"Quanto fa tre più quattro?\", \"pt-BR\": \"Quanto é três mais quatro?\", \"pt-PT\": \"Quanto é três mais quatro?\", \"ca-ES\": \"Quant fan tres més quatre?\", \"gl-ES\": \"Canto é tres máis catro?\", \"eu-ES\": \"Zenbat da hiru gehi lau?\"}",
             "fields": {
              "TEXT": "What is three plus four?",
@@ -91,7 +91,7 @@
             "next": {
              "block": {
               "type": "controls_if",
-              "id": "B#/FFfah~n`zM1uj$=0N",
+              "id": "2_=Uq}ovy.`q,jNB`{:k",
               "extraState": {
                "hasElse": true
               },
@@ -99,12 +99,12 @@
                "IF0": {
                 "block": {
                  "type": "emkay_answer_is",
-                 "id": "#|uiEAeGpx!7nP.B!mqP",
+                 "id": "y@2%5l)X!Kg)Z3pfh%0j",
                  "inputs": {
                   "ANSWER": {
                    "block": {
                     "type": "variables_get",
-                    "id": ",.YRs3?-c5^@|F@D{Jw#",
+                    "id": "UziwI/9v]m{),E49M01M",
                     "fields": {
                      "VAR": {
                       "id": "v_answer"
@@ -115,7 +115,7 @@
                   "RIGHT": {
                    "block": {
                     "type": "text",
-                    "id": "YZ3}1B}v2M9Z58=O^(_B",
+                    "id": "OY@szn*Ikj#Z=^OVx4I`",
                     "fields": {
                      "TEXT": "7"
                     }
@@ -127,7 +127,7 @@
                "DO0": {
                 "block": {
                  "type": "emkay_say",
-                 "id": "T6V}B*3S8o#aLWVj2[O%",
+                 "id": "L(}JHF+*cH{OKrl(~f*D",
                  "data": "{\"en-US\": \"Right!\", \"da-DK\": \"Rigtigt!\", \"de-DE\": \"Richtig!\", \"nl-NL\": \"Goed zo!\", \"fr-FR\": \"Bravo !\", \"es-ES\": \"¡Correcto!\", \"it-IT\": \"Giusto!\", \"pt-BR\": \"Certo!\", \"pt-PT\": \"Certo!\", \"ca-ES\": \"Correcte!\", \"gl-ES\": \"Correcto!\", \"eu-ES\": \"Zuzen!\"}",
                  "fields": {
                   "TEXT": "Right!"
@@ -135,7 +135,7 @@
                  "next": {
                   "block": {
                    "type": "math_change",
-                   "id": "KcA_{x$Vb!hbCf_E)a^}",
+                   "id": "qmkH*|;ZmrVsOvAsQKB/",
                    "fields": {
                     "VAR": {
                      "id": "v_points"
@@ -145,7 +145,7 @@
                     "DELTA": {
                      "block": {
                       "type": "math_number",
-                      "id": "g}u-bNFEa[KY=M?L+fKW",
+                      "id": "!0zn{2c7tKR5aVZMy%h0",
                       "fields": {
                        "NUM": 1
                       }
@@ -159,7 +159,7 @@
                "ELSE": {
                 "block": {
                  "type": "emkay_say",
-                 "id": "-fcm9-~EYOR+BGl,NI#3",
+                 "id": "$n?33C0JB~*vnjl7Qz]=",
                  "data": "{\"en-US\": \"Not quite – it is seven.\", \"da-DK\": \"Ikke helt – det er syv.\", \"de-DE\": \"Nicht ganz – es ist sieben.\", \"nl-NL\": \"Bijna – het is zeven.\", \"fr-FR\": \"Pas tout à fait – c'est sept.\", \"es-ES\": \"Casi – es siete.\", \"it-IT\": \"Non proprio – fa sette.\", \"pt-BR\": \"Quase – é sete.\", \"pt-PT\": \"Quase – é sete.\", \"ca-ES\": \"Gairebé – és set.\", \"gl-ES\": \"Case – é sete.\", \"eu-ES\": \"Ia – zazpi da.\"}",
                  "fields": {
                   "TEXT": "Not quite – it is seven."
@@ -170,7 +170,7 @@
               "next": {
                "block": {
                 "type": "emkay_ask",
-                "id": "leJ!xU:Itrz6$W-n`yj^",
+                "id": ":1Q9KCCsUISk#7#`6.)u",
                 "data": "{\"en-US\": \"How many legs does a spider have?\", \"da-DK\": \"Hvor mange ben har en edderkop?\", \"de-DE\": \"Wie viele Beine hat eine Spinne?\", \"nl-NL\": \"Hoeveel poten heeft een spin?\", \"fr-FR\": \"Combien de pattes a une araignée ?\", \"es-ES\": \"¿Cuántas patas tiene una araña?\", \"it-IT\": \"Quante zampe ha un ragno?\", \"pt-BR\": \"Quantas patas tem uma aranha?\", \"pt-PT\": \"Quantas patas tem uma aranha?\", \"ca-ES\": \"Quantes potes té una aranya?\", \"gl-ES\": \"Cantas patas ten unha araña?\", \"eu-ES\": \"Zenbat hanka ditu armiarma batek?\"}",
                 "fields": {
                  "TEXT": "How many legs does a spider have?",
@@ -181,7 +181,7 @@
                 "next": {
                  "block": {
                   "type": "controls_if",
-                  "id": "xbK9oXrzM@~qoYESkkZ#",
+                  "id": "%4@R!+lkb+zLx+5*}_@:",
                   "extraState": {
                    "hasElse": true
                   },
@@ -189,12 +189,12 @@
                    "IF0": {
                     "block": {
                      "type": "emkay_answer_is",
-                     "id": "1x^42YZFl1AU/.5XW-#^",
+                     "id": "NVhu:OkpcqRKPxS!b:8O",
                      "inputs": {
                       "ANSWER": {
                        "block": {
                         "type": "variables_get",
-                        "id": "bME`QR){%G[GBU%a8]vD",
+                        "id": "e]U](pQW^Qzb_fKL*zC+",
                         "fields": {
                          "VAR": {
                           "id": "v_answer"
@@ -205,7 +205,7 @@
                       "RIGHT": {
                        "block": {
                         "type": "text",
-                        "id": "}*A6Rxb6|zoMKlEX[xTD",
+                        "id": "^VP:--f_nOKC;=6ZMYv}",
                         "fields": {
                          "TEXT": "8"
                         }
@@ -217,7 +217,7 @@
                    "DO0": {
                     "block": {
                      "type": "emkay_say",
-                     "id": "D{^(Y7BFNuf*6;5fS=)l",
+                     "id": "$yF,ts![3_}`zy]8q;ov",
                      "data": "{\"en-US\": \"Right!\", \"da-DK\": \"Rigtigt!\", \"de-DE\": \"Richtig!\", \"nl-NL\": \"Goed zo!\", \"fr-FR\": \"Bravo !\", \"es-ES\": \"¡Correcto!\", \"it-IT\": \"Giusto!\", \"pt-BR\": \"Certo!\", \"pt-PT\": \"Certo!\", \"ca-ES\": \"Correcte!\", \"gl-ES\": \"Correcto!\", \"eu-ES\": \"Zuzen!\"}",
                      "fields": {
                       "TEXT": "Right!"
@@ -225,7 +225,7 @@
                      "next": {
                       "block": {
                        "type": "math_change",
-                       "id": "ejsk!b^BF~U(zA$HwM_|",
+                       "id": "Ws3}Nav9%#Vcn4^%K90y",
                        "fields": {
                         "VAR": {
                          "id": "v_points"
@@ -235,7 +235,7 @@
                         "DELTA": {
                          "block": {
                           "type": "math_number",
-                          "id": "iM(;]%*h|pg(fQ]^(Nhc",
+                          "id": "J*-7%=[T4lNq.8H[LJUg",
                           "fields": {
                            "NUM": 1
                           }
@@ -249,7 +249,7 @@
                    "ELSE": {
                     "block": {
                      "type": "emkay_say",
-                     "id": "|9Kz_WMz{z4(k5Uqku8|",
+                     "id": "qs0:FX0byr3cpjwxNdy;",
                      "data": "{\"en-US\": \"Not quite – it has eight.\", \"da-DK\": \"Ikke helt – den har otte.\", \"de-DE\": \"Nicht ganz – sie hat acht.\", \"nl-NL\": \"Bijna – hij heeft er acht.\", \"fr-FR\": \"Pas tout à fait – elle en a huit.\", \"es-ES\": \"Casi – tiene ocho.\", \"it-IT\": \"Non proprio – ne ha otto.\", \"pt-BR\": \"Quase – tem oito.\", \"pt-PT\": \"Quase – tem oito.\", \"ca-ES\": \"Gairebé – en té vuit.\", \"gl-ES\": \"Case – ten oito.\", \"eu-ES\": \"Ia – zortzi ditu.\"}",
                      "fields": {
                       "TEXT": "Not quite – it has eight."
@@ -260,7 +260,7 @@
                   "next": {
                    "block": {
                     "type": "emkay_ask",
-                    "id": "%`u3~7X20w+BYX_D)f@)",
+                    "id": "$tTJZDJZrPEoRv9xw.}m",
                     "data": "{\"en-US\": \"How many days are there in a week?\", \"da-DK\": \"Hvor mange dage er der på en uge?\", \"de-DE\": \"Wie viele Tage hat eine Woche?\", \"nl-NL\": \"Hoeveel dagen heeft een week?\", \"fr-FR\": \"Combien de jours y a-t-il dans une semaine ?\", \"es-ES\": \"¿Cuántos días tiene una semana?\", \"it-IT\": \"Quanti giorni ci sono in una settimana?\", \"pt-BR\": \"Quantos dias tem uma semana?\", \"pt-PT\": \"Quantos dias tem uma semana?\", \"ca-ES\": \"Quants dies té una setmana?\", \"gl-ES\": \"Cantos días ten unha semana?\", \"eu-ES\": \"Zenbat egun ditu aste batek?\"}",
                     "fields": {
                      "TEXT": "How many days are there in a week?",
@@ -271,7 +271,7 @@
                     "next": {
                      "block": {
                       "type": "controls_if",
-                      "id": "rK#3II@m7gzYjsDUrMpU",
+                      "id": "hC:R8?@`cKMdLQ[jtDTR",
                       "extraState": {
                        "hasElse": true
                       },
@@ -279,12 +279,12 @@
                        "IF0": {
                         "block": {
                          "type": "emkay_answer_is",
-                         "id": "D0:RRy8:C,^ae7dpg7Ux",
+                         "id": "$Xlz:Jt[Vf:vax8|=2wX",
                          "inputs": {
                           "ANSWER": {
                            "block": {
                             "type": "variables_get",
-                            "id": "5#Op!HW]y^6%;)Fn+`I9",
+                            "id": "FjX+mhudEq`|/azJ?Tnk",
                             "fields": {
                              "VAR": {
                               "id": "v_answer"
@@ -295,7 +295,7 @@
                           "RIGHT": {
                            "block": {
                             "type": "text",
-                            "id": "^~|(lN)?Syadr!k.*ra!",
+                            "id": "9]d}EQA;lejD~lLdHn^z",
                             "fields": {
                              "TEXT": "7"
                             }
@@ -307,7 +307,7 @@
                        "DO0": {
                         "block": {
                          "type": "emkay_say",
-                         "id": "f]P@Qy[Y}E$P|(0f{J}O",
+                         "id": "q+1@`vfN11(|j=x]If`g",
                          "data": "{\"en-US\": \"Right!\", \"da-DK\": \"Rigtigt!\", \"de-DE\": \"Richtig!\", \"nl-NL\": \"Goed zo!\", \"fr-FR\": \"Bravo !\", \"es-ES\": \"¡Correcto!\", \"it-IT\": \"Giusto!\", \"pt-BR\": \"Certo!\", \"pt-PT\": \"Certo!\", \"ca-ES\": \"Correcte!\", \"gl-ES\": \"Correcto!\", \"eu-ES\": \"Zuzen!\"}",
                          "fields": {
                           "TEXT": "Right!"
@@ -315,7 +315,7 @@
                          "next": {
                           "block": {
                            "type": "math_change",
-                           "id": "7fM.E@[=06)H2(+Z=H$@",
+                           "id": "VF)~pA;o}xRCTqCL#A{T",
                            "fields": {
                             "VAR": {
                              "id": "v_points"
@@ -325,7 +325,7 @@
                             "DELTA": {
                              "block": {
                               "type": "math_number",
-                              "id": "0t$XOjpD#@{KN$odcQYh",
+                              "id": "gcvK?hnlCC*e3_+!!qGr",
                               "fields": {
                                "NUM": 1
                               }
@@ -339,7 +339,7 @@
                        "ELSE": {
                         "block": {
                          "type": "emkay_say",
-                         "id": "iPZ7wADz],7$GfjmvhPe",
+                         "id": "kIzlYBAk0Y0.do~qws6T",
                          "data": "{\"en-US\": \"Not quite – there are seven.\", \"da-DK\": \"Ikke helt – der er syv.\", \"de-DE\": \"Nicht ganz – es sind sieben.\", \"nl-NL\": \"Bijna – het zijn er zeven.\", \"fr-FR\": \"Pas tout à fait – il y en a sept.\", \"es-ES\": \"Casi – son siete.\", \"it-IT\": \"Non proprio – sono sette.\", \"pt-BR\": \"Quase – são sete.\", \"pt-PT\": \"Quase – são sete.\", \"ca-ES\": \"Gairebé – en són set.\", \"gl-ES\": \"Case – son sete.\", \"eu-ES\": \"Ia – zazpi dira.\"}",
                          "fields": {
                           "TEXT": "Not quite – there are seven."
@@ -350,7 +350,7 @@
                       "next": {
                        "block": {
                         "type": "emkay_say",
-                        "id": "tJfO?{4KiGH?j*aNcK]$",
+                        "id": "+Xz$^R3.]vtt0V[rYv+k",
                         "data": "{\"en-US\": \"You got {points} out of three.\", \"da-DK\": \"Du fik {points} ud af tre.\", \"de-DE\": \"Du hast {points} von drei.\", \"nl-NL\": \"Je hebt er {points} van de drie goed.\", \"fr-FR\": \"Tu as {points} sur trois.\", \"es-ES\": \"Has acertado {points} de tres.\", \"it-IT\": \"Hai fatto {points} su tre.\", \"pt-BR\": \"Você acertou {points} de três.\", \"pt-PT\": \"Acertaste {points} em três.\", \"ca-ES\": \"Has encertat {points} de tres.\", \"gl-ES\": \"Acertaches {points} de tres.\", \"eu-ES\": \"Hirutik {points} asmatu dituzu.\"}",
                         "fields": {
                          "TEXT": "You got {points} out of three."
