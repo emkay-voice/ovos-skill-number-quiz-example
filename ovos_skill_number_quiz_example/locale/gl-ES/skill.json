@@ -3,5 +3,6 @@
   "description": "Say “let's have a quiz”: three questions, and Emkay counts the points. “Seven” and “7” are both right – the answer only has to be close enough.",
   "examples": [
     "fagamos un concurso"
-  ]
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-number-quiz-example/main/icon.png"
 }
