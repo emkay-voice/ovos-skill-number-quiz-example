@@ -4,5 +4,5 @@
   "examples": [
     "let's have a quiz"
   ],
-  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-number-quiz-example/main/icon.png"
+  "icon": "icon.svg"
 }

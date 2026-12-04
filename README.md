@@ -1,4 +1,4 @@
-# <img src='icon.png' card_color='#22a7f0' width='50' height='50' style='vertical-align:bottom'/> A quiz
+# <img src='icon.svg' card_color='#22a7f0' width='50' height='50' style='vertical-align:bottom'/> A quiz
 
 Say “let's have a quiz”: three questions, and Emkay counts the points. “Seven” and “7” are both right – the answer only has to be close enough.
 
@@ -16,6 +16,18 @@ OpenVoiceOS, not only on [Emkay](https://emkay.ai).
 Want to go further? Open it in [Emkay Code](https://dev.emkay.ai/code) and change
 the Python – then the blocks no longer match, and that's fine.
 
+## Make it yours
+
+- **The icon** – `icon.svg`, in a blue dashed "make it yours" frame, is a
+  stand-in. Put your own drawing there (512 × 512, SVG or PNG; a PNG is then
+  `icon.png`, so change the name here and in `skill.json`). The store shows it.
+- **This text** – change `README.md`, or write it in Emkay Blocks under
+  *About the skill*. Tell people what the skill does and what to say.
+- **Name, description and examples in the store** – `ovos_skill_number_quiz_example/locale/<language>/skill.json`,
+  or *About the skill* in Emkay Blocks, in every language the skill speaks.
+
+Want it to look like emkay-voice's own skills? [emkay-voice/design](https://github.com/emkay-voice/design) shows how.
+
 Install: `pip install git+https://github.com/emkay-voice/ovos-skill-number-quiz-example`
 
 One of Emkay Blocks' examples – [open it as blocks](https://blocks.emkay.ai/?example=quiz), or start your own from it in
@@ -24,4 +36,4 @@ Emkay Code (*Emkay: New skill…*). This repository is made from the example by 
 
 ## License
 
-Apache-2.0
+Apache-2.0 (in `pyproject.toml`) – yours to change.
