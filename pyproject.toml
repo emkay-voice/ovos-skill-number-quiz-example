@@ -27,4 +27,4 @@ Icon = "https://raw.githubusercontent.com/emkay-voice/ovos-skill-number-quiz-exa
 packages = ["ovos_skill_number_quiz_example"]
 
 [tool.setuptools.package-data]
-ovos_skill_number_quiz_example = ["locale/**/*"]
+ovos_skill_number_quiz_example = ["locale/**/*", "media/*", "faces/*", "*.json"]
