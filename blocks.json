@@ -122,18 +122,36 @@
                  },
                  "next": {
                   "block": {
-                   "type": "math_change",
+                   "type": "emkay_face_expression",
                    "fields": {
-                    "VAR": {
-                     "id": "v_points"
-                    }
+                    "NAME": "happy"
                    },
                    "inputs": {
-                    "DELTA": {
-                     "block": {
+                    "SECS": {
+                     "shadow": {
                       "type": "math_number",
                       "fields": {
-                       "NUM": 1
+                       "NUM": 1.5
+                      }
+                     }
+                    }
+                   },
+                   "next": {
+                    "block": {
+                     "type": "math_change",
+                     "fields": {
+                      "VAR": {
+                       "id": "v_points"
+                      }
+                     },
+                     "inputs": {
+                      "DELTA": {
+                       "block": {
+                        "type": "math_number",
+                        "fields": {
+                         "NUM": 1
+                        }
+                       }
                       }
                      }
                     }
@@ -148,6 +166,24 @@
                  "data": "{\"en-US\": \"Not quite – it is seven.\", \"da-DK\": \"Ikke helt – det er syv.\", \"de-DE\": \"Nicht ganz – es ist sieben.\", \"nl-NL\": \"Bijna – het is zeven.\", \"fr-FR\": \"Pas tout à fait – c'est sept.\", \"es-ES\": \"Casi – es siete.\", \"it-IT\": \"Non proprio – fa sette.\", \"pt-BR\": \"Quase – é sete.\", \"pt-PT\": \"Quase – é sete.\", \"ca-ES\": \"Gairebé – és set.\", \"gl-ES\": \"Case – é sete.\", \"eu-ES\": \"Ia – zazpi da.\"}",
                  "fields": {
                   "TEXT": "Not quite – it is seven."
+                 },
+                 "next": {
+                  "block": {
+                   "type": "emkay_face_expression",
+                   "fields": {
+                    "NAME": "almost"
+                   },
+                   "inputs": {
+                    "SECS": {
+                     "shadow": {
+                      "type": "math_number",
+                      "fields": {
+                       "NUM": 1.5
+                      }
+                     }
+                    }
+                   }
+                  }
                  }
                 }
                }
@@ -203,18 +239,36 @@
                      },
                      "next": {
                       "block": {
-                       "type": "math_change",
+                       "type": "emkay_face_expression",
                        "fields": {
-                        "VAR": {
-                         "id": "v_points"
-                        }
+                        "NAME": "happy"
                        },
                        "inputs": {
-                        "DELTA": {
-                         "block": {
+                        "SECS": {
+                         "shadow": {
                           "type": "math_number",
                           "fields": {
-                           "NUM": 1
+                           "NUM": 1.5
+                          }
+                         }
+                        }
+                       },
+                       "next": {
+                        "block": {
+                         "type": "math_change",
+                         "fields": {
+                          "VAR": {
+                           "id": "v_points"
+                          }
+                         },
+                         "inputs": {
+                          "DELTA": {
+                           "block": {
+                            "type": "math_number",
+                            "fields": {
+                             "NUM": 1
+                            }
+                           }
                           }
                          }
                         }
@@ -229,6 +283,24 @@
                      "data": "{\"en-US\": \"Not quite – it has eight.\", \"da-DK\": \"Ikke helt – den har otte.\", \"de-DE\": \"Nicht ganz – sie hat acht.\", \"nl-NL\": \"Bijna – hij heeft er acht.\", \"fr-FR\": \"Pas tout à fait – elle en a huit.\", \"es-ES\": \"Casi – tiene ocho.\", \"it-IT\": \"Non proprio – ne ha otto.\", \"pt-BR\": \"Quase – tem oito.\", \"pt-PT\": \"Quase – tem oito.\", \"ca-ES\": \"Gairebé – en té vuit.\", \"gl-ES\": \"Case – ten oito.\", \"eu-ES\": \"Ia – zortzi ditu.\"}",
                      "fields": {
                       "TEXT": "Not quite – it has eight."
+                     },
+                     "next": {
+                      "block": {
+                       "type": "emkay_face_expression",
+                       "fields": {
+                        "NAME": "almost"
+                       },
+                       "inputs": {
+                        "SECS": {
+                         "shadow": {
+                          "type": "math_number",
+                          "fields": {
+                           "NUM": 1.5
+                          }
+                         }
+                        }
+                       }
+                      }
                      }
                     }
                    }
@@ -284,18 +356,36 @@
                          },
                          "next": {
                           "block": {
-                           "type": "math_change",
+                           "type": "emkay_face_expression",
                            "fields": {
-                            "VAR": {
-                             "id": "v_points"
-                            }
+                            "NAME": "happy"
                            },
                            "inputs": {
-                            "DELTA": {
-                             "block": {
+                            "SECS": {
+                             "shadow": {
                               "type": "math_number",
                               "fields": {
-                               "NUM": 1
+                               "NUM": 1.5
+                              }
+                             }
+                            }
+                           },
+                           "next": {
+                            "block": {
+                             "type": "math_change",
+                             "fields": {
+                              "VAR": {
+                               "id": "v_points"
+                              }
+                             },
+                             "inputs": {
+                              "DELTA": {
+                               "block": {
+                                "type": "math_number",
+                                "fields": {
+                                 "NUM": 1
+                                }
+                               }
                               }
                              }
                             }
@@ -310,6 +400,24 @@
                          "data": "{\"en-US\": \"Not quite – there are seven.\", \"da-DK\": \"Ikke helt – der er syv.\", \"de-DE\": \"Nicht ganz – es sind sieben.\", \"nl-NL\": \"Bijna – het zijn er zeven.\", \"fr-FR\": \"Pas tout à fait – il y en a sept.\", \"es-ES\": \"Casi – son siete.\", \"it-IT\": \"Non proprio – sono sette.\", \"pt-BR\": \"Quase – são sete.\", \"pt-PT\": \"Quase – são sete.\", \"ca-ES\": \"Gairebé – en són set.\", \"gl-ES\": \"Case – son sete.\", \"eu-ES\": \"Ia – zazpi dira.\"}",
                          "fields": {
                           "TEXT": "Not quite – there are seven."
+                         },
+                         "next": {
+                          "block": {
+                           "type": "emkay_face_expression",
+                           "fields": {
+                            "NAME": "almost"
+                           },
+                           "inputs": {
+                            "SECS": {
+                             "shadow": {
+                              "type": "math_number",
+                              "fields": {
+                               "NUM": 1.5
+                              }
+                             }
+                            }
+                           }
+                          }
                          }
                         }
                        }
@@ -320,6 +428,58 @@
                         "data": "{\"en-US\": \"You got {points} out of three.\", \"da-DK\": \"Du fik {points} ud af tre.\", \"de-DE\": \"Du hast {points} von drei.\", \"nl-NL\": \"Je hebt er {points} van de drie goed.\", \"fr-FR\": \"Tu as {points} sur trois.\", \"es-ES\": \"Has acertado {points} de tres.\", \"it-IT\": \"Hai fatto {points} su tre.\", \"pt-BR\": \"Você acertou {points} de três.\", \"pt-PT\": \"Acertaste {points} em três.\", \"ca-ES\": \"Has encertat {points} de tres.\", \"gl-ES\": \"Acertaches {points} de tres.\", \"eu-ES\": \"Hirutik {points} asmatu dituzu.\"}",
                         "fields": {
                          "TEXT": "You got {points} out of three."
+                        },
+                        "next": {
+                         "block": {
+                          "type": "emkay_face_expression",
+                          "fields": {
+                           "NAME": "proud"
+                          },
+                          "inputs": {
+                           "SECS": {
+                            "shadow": {
+                             "type": "math_number",
+                             "fields": {
+                              "NUM": 3
+                             }
+                            }
+                           }
+                          },
+                          "next": {
+                           "block": {
+                            "type": "emkay_page",
+                            "inputs": {
+                             "PARTS": {
+                              "block": {
+                               "type": "emkay_page_heading",
+                               "data": "{\"en-US\": \"A quiz\", \"da-DK\": \"En quiz\", \"de-DE\": \"Ein Quiz\", \"nl-NL\": \"Een quiz\", \"fr-FR\": \"Un quiz\", \"es-ES\": \"Un concurso\", \"it-IT\": \"Un quiz\", \"pt-BR\": \"Um quiz\", \"pt-PT\": \"Um quiz\", \"ca-ES\": \"Un concurs\", \"gl-ES\": \"Un concurso\", \"eu-ES\": \"Galdetegi bat\"}",
+                               "fields": {
+                                "TEXT": "A quiz"
+                               },
+                               "next": {
+                                "block": {
+                                 "type": "emkay_page_big",
+                                 "data": "{\"en-US\": \"{points} / 3\", \"da-DK\": \"{points} / 3\", \"de-DE\": \"{points} / 3\", \"nl-NL\": \"{points} / 3\", \"fr-FR\": \"{points} / 3\", \"es-ES\": \"{points} / 3\", \"it-IT\": \"{points} / 3\", \"pt-BR\": \"{points} / 3\", \"pt-PT\": \"{points} / 3\", \"ca-ES\": \"{points} / 3\", \"gl-ES\": \"{points} / 3\", \"eu-ES\": \"{points} / 3\"}",
+                                 "fields": {
+                                  "TEXT": "{points} / 3"
+                                 },
+                                 "next": {
+                                  "block": {
+                                   "type": "emkay_page_button",
+                                   "data": "{\"en-US\": \"Quiz time\", \"da-DK\": \"Quiztid\", \"de-DE\": \"Quizzeit\", \"nl-NL\": \"Quiztijd\", \"fr-FR\": \"C'est l'heure du quiz\", \"es-ES\": \"Hora del concurso\", \"it-IT\": \"È ora del quiz\", \"pt-BR\": \"Hora do quiz\", \"pt-PT\": \"Hora do quiz\", \"ca-ES\": \"Hora del concurs\", \"gl-ES\": \"Hora do concurso\", \"eu-ES\": \"Galdetegi ordua\"}",
+                                   "fields": {
+                                    "TEXT": "Quiz time"
+                                   }
+                                  }
+                                 }
+                                }
+                               }
+                              }
+                             }
+                            }
+                           }
+                          }
+                         }
                         }
                        }
                       }
